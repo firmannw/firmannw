@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hello 👋, I'm firman aji
 
-<!--
-**firmannw/firmannw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
 
-Here are some ideas to get you started:
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="c++" width="40" height="40"/>&nbsp;
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## GitHub Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=firmannw&show_icons=true&count_private=true&theme=dark" alt="GitHub Statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=firmannw&layout=compact&theme=dark" alt="Most used languages" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=firmannw&theme=dark" alt="GitHub Streak" />
+
+<img src="https://profile-counter.glitch.me/firmannw/count.svg?" alt="visitors count" />
+
+## GitHub Trophies
+
+<img src="https://github-profile-trophy.vercel.app/?username=firmannw" alt="trophy" />
+
+## GitHub Activity Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=firmannw&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph" />
+
