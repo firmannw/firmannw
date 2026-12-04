@@ -26,3 +26,4 @@
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=firmannw&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph" />
 
+[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Ada+%F0%9F%91%8B;I+build+compilers+and+tiny+tools;Currently%3A+a+Rust+database)](https://gitshine.com/widgets)
