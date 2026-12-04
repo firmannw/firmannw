@@ -2,7 +2,6 @@
 
 [![Profile views of firmannw](https://gitshine.com/views/firmannw?style=badge)](https://gitshine.com/widgets)
 
-- 🔭 I'm working on Building web applications and exploring data-driven solutions.
 - 🌱 I'm learning Web Development, Data Analytics & System Analysis
 - ⚡ Fun fact: I enjoy turning complex problems into simple, useful solutions. 🚀
 
